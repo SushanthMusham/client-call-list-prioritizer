@@ -1,0 +1,13 @@
+priority,client_id,name,segment,balance_lakhs,reason,recommended_action
+HIGH,C008,Verma Holdings,Private Banking,210,KYC due in 18 days,Retention / compliance call first
+HIGH,C011,Lakshmi Jewellers,Wealth & Trade,95,KYC due in 28 days,Retention / compliance call first
+HIGH,C005,Surya Exports,Wealth & Trade,40,KYC due in 20 days,Retention / compliance call first
+HIGH,C007,Narmada Logistics,Business Banking,32,Balance dropped 22%,Retention / compliance call first
+HIGH,C001,Kiran Traders,Business Banking,18,KYC due in 10 days; Balance dropped 25%,Retention / compliance call first
+MEDIUM,C002,Apex Steel,Wholesale Banking,120,No contact in 35 days,Check-in + pitch Sweep-in FD / Wealth
+MEDIUM,C004,Meera Wealth,Private Banking,85,No contact in 40 days,Check-in + pitch Sweep-in FD / Wealth
+MEDIUM,C003,Rao Textiles,Business Banking,25,MSME account without Overdraft facility,Pitch InstaBIZ Working Capital Overdraft
+MEDIUM,C012,Kaveri Foods,Business Banking,22,MSME account without Overdraft facility,Pitch InstaBIZ Working Capital Overdraft
+MEDIUM,C009,Godavari Agro,Business Banking,14,No contact in 33 days,Schedule routine relationship review
+LOW,C010,Prism Pharma,Wholesale Banking,150,Account healthy and recently contacted,No urgent action
+LOW,C006,Deccan Infra,Wholesale Banking,60,Account healthy and recently contacted,No urgent action

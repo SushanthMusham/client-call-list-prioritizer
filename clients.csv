@@ -1,0 +1,13 @@
+client_id,name,segment,balance_lakhs,balance_change_pct,kyc_days_left,days_since_call,has_overdraft,has_fd
+C001,Kiran Traders,Business Banking,18,-25,10,20,no,no
+C002,Apex Steel,Wholesale Banking,120,-2,90,35,yes,no
+C003,Rao Textiles,Business Banking,25,12,60,18,no,yes
+C004,Meera Wealth,Private Banking,85,-5,120,40,no,no
+C005,Surya Exports,Wealth & Trade,40,4,20,10,yes,yes
+C006,Deccan Infra,Wholesale Banking,60,3,150,8,yes,yes
+C007,Narmada Logistics,Business Banking,32,-22,75,14,no,no
+C008,Verma Holdings,Private Banking,210,-1,18,42,no,yes
+C009,Godavari Agro,Business Banking,14,8,110,33,yes,no
+C010,Prism Pharma,Wholesale Banking,150,6,95,12,yes,no
+C011,Lakshmi Jewellers,Wealth & Trade,95,-8,28,25,yes,no
+C012,Kaveri Foods,Business Banking,22,5,80,10,no,no
